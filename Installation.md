@@ -10,7 +10,7 @@ From the downloaded repo root:
 python -m pip install -e .
 ```
 
-This installs the console script named 'rescue'
+This installs the console script named `rescue`
 
 ## Verify Installation
 
