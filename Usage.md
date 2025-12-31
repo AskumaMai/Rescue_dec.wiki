@@ -41,7 +41,7 @@ Here, the default pattern would be `*_counts.txt`. This pattern allows Rescue to
 
 This command would produce a simulated artificial sample in the current working directory. You can specify an output directorying using the `--out_path` or `-o` command.
 
-As previously mentioned, the name `DATA` will be preserved so the default output would be `DATA_4000.h5ad` in this example where the `4000` records the number of samples in this dataset.
+As previously mentioned, the name `DATA` will be preserved so the default output would be `DATA_4000.h5ad` in this example, where the `4000` records the number of samples in this dataset.
 
 For more parameters for finer tuning, type:
 
