@@ -14,9 +14,23 @@ In the `train` step, Rescue uses the simulated bulk datasets to train our model.
 
 Finally, in the `predict` step, Predictions are generated from the trained models from either simulated data (evaluation of model) or real bulk RNA-seq data
 
-## scRNA-seq data preprocessing
+## scRNA-seq data preprocessing and formatting
 
+You can use Python, R, or other programming languages for data preprocessing to get cell type files and scRNA-seq expression matrices.
 
+We used [Tutorial PBMC(3k)_R](https://github.com/xyMa00/Rescue/wiki/PBMC_R) for all data preprocessing.
+
+In order to allow Rescue to recognize your data, the data should be stored as:
+
+- `celltypes.txt`
+
+where there is only one column storing all the celltypes of the scRNA sample with the column name as "Celltype"
+
+- `counts.txt`
+
+which should be a file of shape m X n, where m are your samples and n are your feature genes. So each row corresponds to a sample with all the counts of respective genes.
+
+You can check the Dataset section for examples if you are in doubt.
 
 ## rescue simulate
 
