@@ -1,5 +1,3 @@
-# Usage
-
 The Rescue standard workflow involves three steps:
 
 - `rescue simulate`
