@@ -4,7 +4,7 @@ To allow a quick start, all the file directories and names as well as other trai
 
 ## Working directory preparation
 
-Please either prepare your own `celltypes.txt` and `counts.txt` or simply use our prepared sets and put them in a folder under working directory named `data`
+Please either prepare your own `celltypes.txt` and `counts.txt` or simply use our prepared sets and put them in a folder under working directory as `\data\`
 
 ## Simulation
 
