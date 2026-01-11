@@ -18,7 +18,7 @@ Finally, in the `predict` step, Predictions are generated from the trained model
 
 You can use Python, R, or other programming languages for data preprocessing to get cell type files and scRNA-seq expression matrices.
 
-We used [Tutorial PBMC(3k)_R](https://github.com/xyMa00/Rescue/wiki/PBMC_R) for all data preprocessing.
+We used [Seurat_PBMC3k_tutorial](https://satijalab.org/seurat/articles/pbmc3k_tutorial.html) for all data preprocessing.
 
 In order to allow Rescue to recognize your data, the data should be stored as:
 
