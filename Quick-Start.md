@@ -1,6 +1,6 @@
 # Here, we provide a full quick start that you can follow (brainlessly) to run rescue.
 
-To allow a quick start, all the file directories and names as well as other training parameters are stored as Default and are tunable. Please find out more through Usage or the command `--help` after each function.
+To allow a quick start, all the file directories and names as well as other training parameters are stored as Default and are tunable. Please find out more through [Usage](https://github.com/AskumaMai/Rescue_dec/wiki/Usage) or the command `--help` after each function.
 
 ## Working directory preparation
 
@@ -62,4 +62,4 @@ This would produce two diagrams:
 
 ## Further Information
 
-Again, all the params used are stored as default to allow a quite start. We provide a lot of tunable params in rescue and they can easily being accessed through our Usage page or using the `--help` command following every function.
+Again, all the params used are stored as default to allow a quite start. We provide a lot of tunable params in rescue and they can easily being accessed through our [Usage](https://github.com/AskumaMai/Rescue_dec/wiki/Usage) page or using the `--help` command following every function.
