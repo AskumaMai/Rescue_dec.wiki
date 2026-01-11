@@ -1,7 +1,3 @@
-# Installation
-
-Since Rescue is still under development, we only provide a local installation via pip on linux (including WSL).
-
 ## Install from source (editable)
 
 From the downloaded repo root:
