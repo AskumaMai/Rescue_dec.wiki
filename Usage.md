@@ -6,7 +6,7 @@ The Rescue standard workflow involves three steps:
 - `rescue train`
 - `rescue predict`
 
-and an additional evaluation step if you want to benchmark the model through plots:
+and an additional evaluation function for some simple plots:
 
 - `rescue evaluate`
 
@@ -32,7 +32,7 @@ where `DATA` is the name code of the dataset which needs to be the same for both
 For example, you can generate an dataset with *4000* artificial bulk samples with *500* cells per samples with the following command:
 
 ```bash
-rescue simulate --n_samples 4000 --n_cells 500 --data <data_directory> --pattern <your_file_pattern>
+rescue simulate --n_samples 4000 --n_cells 500 --data <data_directory> --pattern <your_file_pattern> --out_name <your preferred dataset name>
 ```
 
 Here, the default pattern would be `*_counts.txt`. This pattern allows Rescue to find `DATASET_counts.txt` and `DATASET_celltypes.txt` datasets. 
@@ -43,8 +43,52 @@ This command would produce a simulated artificial sample in the current working 
 
 As previously mentioned, the name `DATA` will be preserved so the default output would be `DATA_4000.h5ad` in this example, where the `4000` records the number of samples in this dataset.
 
-For more parameters for finer tuning, type:
+For more parameters for finer tuning, find using:
 
 ```bash
 rescue simulate --help
+```
+
+
+## rescue train
+
+With datasets prepared, it is the time for training your model. Training is simple, just tell the model where the datasets are:
+
+```bash
+rescue train --data_path <training file> --test_path <validation file>
+```
+
+By default, the model is trained 1500 iterations with a early stop algorithm for 50 consecutive iterations without improvements.
+
+When not specified, the model is saved to the working directory as `model.pt`. If wanted to save elsewhere, use:
+
+```bash
+--out-dir <path/to/model/>
+```
+
+## rescue predict
+
+Finally, your model is trained so it is time for predictions. If a model is just trained in the working directory, you do not need to specify the model directory and can just use the following for deconvolution:
+
+```bash
+rescue predict --data_path <training file> --test_path <prediction file>
+```
+
+or just add the model path parameter:
+
+```bash
+--model_path <path/to/model.pt>
+```
+
+**Important**
+
+The `--data_path` is essential as it makes sure only common genes is used for prediction.
+
+
+## rescue evaluate
+
+This is a simple function that easily plots the RMSE and CCC correlation graph. Use the following code to produce these two graphs in working directory
+
+```bash
+rescue evaluate --adata_path <.h5ad file for prediction> --results_path <path to model prediction>
 ```
