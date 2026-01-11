@@ -1,4 +1,6 @@
-# Here, we provide a full quick start that you can follow (brainlessly) to run rescue.
+# Quick Start
+
+Here, we provide a full quick start that you can follow (brainlessly) to run rescue.
 
 To allow a quick start, all the file directories and names as well as other training parameters are stored as Default and are tunable. Please find out more through [Usage](https://github.com/AskumaMai/Rescue_dec/wiki/Usage) or the command `--help` after each function.
 
