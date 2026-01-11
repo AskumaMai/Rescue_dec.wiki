@@ -34,6 +34,7 @@ You should have three new files created as the training goes:
 - `loss_ccc_joint.png` shows the change in ccc and loss across epoches
 - `training_log.csv` stores the loss and ccc for every epoch for reconstructing visualization
 - `model.pt` store the model
+<img width="800" height="500" alt="loss_ccc_joint" src="https://github.com/user-attachments/assets/6cc981ef-56b4-4a0a-a585-c1668899ae5f" />
 
 
 ## Prediction
@@ -58,6 +59,7 @@ rescue evaluate
 This would produce two diagrams:
 - `Correlation_plot.png`
 - `RMSE_plot.png`
+
 
 
 ## Further Information
